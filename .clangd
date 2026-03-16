@@ -2,6 +2,9 @@
 ---
 # Default conditions, apply everywhere.
 
+CompileFlags:
+  CompilationDatabase: build   # replaces --compile-commands-dir in VS Code settings
+
 Diagnostics:
   Includes:
     IgnoreHeader:
